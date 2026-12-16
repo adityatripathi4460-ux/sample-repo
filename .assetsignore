@@ -1,6 +1,6 @@
-# Files in the asset directory that must not be uploaded or served.
 .git
 .gitignore
 .assetsignore
 README.md
 wrangler.jsonc
+.wrangler
