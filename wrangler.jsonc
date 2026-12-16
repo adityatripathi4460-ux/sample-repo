@@ -1,10 +1,10 @@
 {
-  // Cloudflare Workers project that serves this repository as static assets.
+  // Cloudflare Workers project that serves the site in ./public as static assets.
   // `name` must match the Worker / project name in the Cloudflare dashboard.
   "name": "sample-repo",
   "compatibility_date": "2026-12-16",
   "assets": {
-    "directory": "./",
+    "directory": "./public",
     "not_found_handling": "404-page"
   }
 }
