@@ -1,4 +1,4 @@
-# Cloudflare Pages headers for the Shelfmark Library catalogue.
+# Headers for the Shelfmark Library catalogue (Cloudflare Pages and Workers).
 # https://developers.cloudflare.com/pages/configuration/headers/
 
 /*
@@ -9,6 +9,20 @@
   Cross-Origin-Opener-Policy: same-origin
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'
 
+# HTML is never cached, so a deploy is visible on the next reload.
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/404.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# CSS and JS carry a ?v= query string, so a version bump busts them.
 /css/*
   Cache-Control: public, max-age=3600, must-revalidate
 
@@ -17,6 +31,3 @@
 
 /favicon.svg
   Cache-Control: public, max-age=604800
-
-/
-  Cache-Control: public, max-age=0, must-revalidate
