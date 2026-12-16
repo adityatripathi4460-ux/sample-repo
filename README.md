@@ -51,7 +51,7 @@ Then visit `http://localhost:8080`. Opening `public/index.html` directly from th
 
 Availability is derived, not stored: `reference: true` shows “Reference only”, `available > 0` shows “On the shelf”, and anything else shows “On loan”.
 
-Placeholder content to replace before going live: the library name, address and opening hours in `public/index.html`, and the records in `public/js/books.js`.
+Placeholder content to replace before going live: the library name and opening hours in `public/index.html`, and the records in `public/js/books.js`.
 
 ## Deploying: Cloudflare Workers (static assets)
 
