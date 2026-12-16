@@ -71,3 +71,15 @@ npx wrangler pages deploy . --project-name shelfmark-library
 - All colour comes from custom properties at the top of `css/styles.css`. There are no gradients and no background patterns; the palette is black, white and greys only.
 - Icons are inline SVG symbols from the sprite at the top of `index.html`. No emoji, no icon font.
 - The page works without JavaScript for reading the surrounding content; the catalogue itself is filtered in the browser and needs it.
+
+## Deploying to Cloudflare Workers (static assets)
+
+This repository also carries a `wrangler.jsonc`, so it can be deployed as a Worker that serves static assets:
+
+| Setting | Value |
+| ------- | ----- |
+| Build command | `exit 0` (nothing to compile) |
+| Deploy command | `npx --yes wrangler deploy` |
+| Root directory | `/` |
+
+`wrangler.jsonc` sets `assets.directory` to the repository root, `assets.not_found_handling` to `404-page` (so `404.html` is served for unknown paths), and `name` to `sample-repo` — that name must match the Worker name in the Cloudflare dashboard. `_headers` is read from the asset directory by Workers as well as by Pages. `.assetsignore` keeps `.git`, `README.md` and the config files out of the uploaded assets.
