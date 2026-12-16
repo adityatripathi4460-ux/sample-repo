@@ -85,6 +85,6 @@ npx wrangler pages deploy public --project-name shelfmark-library
 ## Notes
 
 - The theme follows the operating system on first visit, then remembers the reader's choice in `localStorage` (`shelfmark.theme`). Layout choice is stored as `shelfmark.view`.
-- All colour comes from custom properties at the top of `css/styles.css`. There are no gradients and no background patterns; the palette is black, white and greys only.
+- All colour comes from custom properties at the top of `css/styles.css`: burnt orange `#c2410c` for the page, darker orange surfaces, off-white text, and a deep brown-orange set for dark mode. There are no gradients and no background patterns.
 - Icons are inline SVG symbols from the sprite at the top of `index.html`. No emoji, no icon font.
 - The surrounding content works without JavaScript; the catalogue itself is filtered in the browser and needs it.

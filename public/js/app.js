@@ -232,7 +232,7 @@
     el.themeToggle.setAttribute("aria-pressed", dark ? "true" : "false");
     el.themeToggle.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
     el.themeToggle.setAttribute("title", dark ? "Switch to light theme" : "Switch to dark theme");
-    if (el.metaTheme) el.metaTheme.setAttribute("content", dark ? "#0c0c0c" : "#ffffff");
+    if (el.metaTheme) el.metaTheme.setAttribute("content", dark ? "#1a0c06" : "#c2410c");
   }
 
   /* ---------- mobile navigation ---------- */
