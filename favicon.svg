@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Shelfmark Library">
+  <rect width="64" height="64" rx="8" fill="#101010"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 49.5A5 5 0 0 1 22 44.5H47"/>
+    <path d="M22 14.5H47v35H22A5 5 0 0 1 17 44.5v-25A5 5 0 0 1 22 14.5Z"/>
+  </g>
+</svg>
